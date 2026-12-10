@@ -14,7 +14,7 @@ Java · Spring Boot · Spring Cloud · MySQL · Redis · RocketMQ · Nacos · Vu
 |---|---|---|
 | [silence-job-center](https://github.com/MoryZ/silence-job-center) | 分布式任务调度平台（基于 snail-job 定制） | DDD 风格重构、表设计、WebSocket 实时日志、Vue3 前端改造 |
 | [silence-config-center](https://github.com/MoryZ/silence-config-center) | 配置中心（已融合进 auth-center） | 参考 Apollo/Nacos 实现 long-polling，CyberArk 密钥集成 |
-| [silence-mq-center](https://github.com/MoryZ/silence-mq-center) | 消息中心（基于 RocketMQ 改造） 
+| [silence-mq-center](https://github.com/MoryZ/silence-mq-center) | 消息中心（基于 RocketMQ 改造）  | 前端页面以及mq消费发布订阅消息 |
 | 诗词文韵小程序 | 独立开发的诗词学习小程序 | 全栈独立交付 |
 
 ## 现在在做
